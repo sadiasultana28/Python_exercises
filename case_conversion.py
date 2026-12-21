@@ -1,5 +1,0 @@
-string = input("Enter the sentence: ")
-print("Uppercase: ", string.upper())
-print("Lowercase: ", string.lower())
-print("Titlecase: " ,string.title())
-print("Capitalized: ", string.capitalize())
