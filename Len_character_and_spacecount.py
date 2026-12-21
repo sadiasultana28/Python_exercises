@@ -1,0 +1,5 @@
+sentence = input("Enter the sentence: ")
+print("Length: ", len(sentence))
+print("First Character: ", sentence[0])
+print("Last Character: ", sentence[-1])
+print("Number of spaces: ", sentence.count(" "))
